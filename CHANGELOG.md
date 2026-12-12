@@ -5,6 +5,35 @@ so on) are the development ledger's numbering and appear here so bug reports can
 name an exact build. Entries are verified in the headset on the test system unless
 marked otherwise.
 
+## Beta 0.5.0 (tag v0.50.0-beta, 2026-12-12): the first beta, playable, expect minor bugs
+
+**Builds 441 to 632.** The first public release since v0.30.0 (the staged v0.49.0-beta was never published; its
+content is folded in here). The tag reads v0.50.0-beta only so it sorts after v0.30.0; the version is Beta 0.5.0.
+Playable from start to finish; a beta: expect minor bugs and changes between versions. Everything below was played in
+the headset on the test machine.
+
+- **Gun handling by hand**: the manual reload (the magazine dropped with a quick B, a fresh one from the chest, seated
+  in the well); the charging handle on every rifle and SMG (624), pistol slides racked and locked back on empty (625),
+  the slide release on a tap of A (629), the HK slap on the MP5 and PSG1 (630), the tick in reach (628), the game's own
+  finger shapes on the handles (627); rounds left fill when the magazine seats (623); the game no longer reloads an
+  empty magazine gun by itself (622).
+- **Two hands**: the front hand at each long gun's own spot (631, from the game's animation data, discovered with
+  WildKit, a community toolkit by Firejumper93), the pistol's cupped two-hand grip (618), the left elbow from tracking
+  (603, 608).
+- **Holsters by reach, on**: right thigh pistol, a long gun over each shoulder, instant swaps.
+- **Scopes zeroed**; the barrel dot on 1x red dots while the left hand holds the gun.
+- **The camera**: black while loading, faded in on your own character (607); the player's body caught at its own update
+  (605); true stereo from the first load (606); co-op keeps the view on your own character.
+- **Controls**: fire mode on right grip + A (575, 580); the suppressor by the left hand at the muzzle (575); grenades
+  from the left thigh only (the right grip + right trigger grenade removed); the old numpad hotkeys removed (620),
+  presets from the F1 panel; test keys built in and off (619).
+- **Menus and the lobby** (632): B is back / cancel in menus, the map, the order wheel and the lobby (the quick-B eject only in
+  the world); the lobby after the main menu is never held black: only the world goes black while the camera locks onto
+  your character (usually about 3 seconds, sometimes 10 seconds or more).
+- **The installer** refuses to install while Windows "Hardware-accelerated GPU scheduling" is on, checking the setting
+  and the live state (a pending restart counts as on).
+- Smooth stick turn, vehicles, the driver's pistol, the parachute, menus in both eyes, haptics (from the 0.49 work).
+
 ## v0.13.0 (2026-10-12): the body
 
 **Builds 132 to 302.** The releases between v0.9.1-test2 and this one (v0.10.0-test1, v0.11.0, v0.11.1,

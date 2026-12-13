@@ -5,6 +5,10 @@ so on) are the development ledger's numbering and appear here so bug reports can
 name an exact build. Entries are verified in the headset on the test system unless
 marked otherwise.
 
+## Beta 0.5.1 (tag v0.50.1-beta, 2026-12-13): a hotfix
+
+The same build 632 as Beta 0.5.0, with `fg_loop = 0` and `lens_mask = 0` in the shipped `grwxr.cfg`: on one tester's PC they gave a multicolored, static, frozen picture in the headset. Already on 0.5.0: set both to 0 in `GRWVR\grwxr.cfg` and restart the game, or reinstall.
+
 ## Beta 0.5.0 (tag v0.50.0-beta, 2026-12-12): the first beta, playable, expect minor bugs
 
 **Builds 441 to 632.** The first public release since v0.30.0 (the staged v0.49.0-beta was never published; its

@@ -5,6 +5,21 @@ so on) are the development ledger's numbering and appear here so bug reports can
 name an exact build. Entries are verified in the headset on the test system unless
 marked otherwise.
 
+## Beta 0.6.0 (tag v0.60.0-beta, 2026-12-14): point at menus, recoil on the gun
+
+**Builds 637 to 648.** Everything below was played in the headset on the test machine, and is on in the shipped `grwxr.cfg`.
+
+- **Menus by pointing** (648, `menu_pointer`): a white dot and a thin beam where you point, a trigger squeeze clicks there. The hand whose trigger you pulled last points; the other hand's first pull only takes over. While you point at a menu the triggers do nothing else. The map, the pause menu and its pages, the Ghost Room.
+- **Menu pages stay flat** (645, `menu_pages`): loadout, skills and options pages opened from the map or the pause menu no longer zoom in and run off the edges after a few seconds, and no longer go black.
+- **The Ghost Room** (647, `ghost_room`): on the flat menu screen from the moment it appears until the loading screen; no black screen, no doubled or off-center picture.
+- **Rounds out of the barrel you see** (640, `shot_muzzle`): long guns no longer hit to the right.
+- **Recoil on the gun, not the view** (641 `recoil_view`, 642 `recoil_arms`): the game's climb no longer lifts your view; the gun and your arms climb by half of it instead, and the rounds follow the barrel.
+- **No view jump after a burst** (643 `aim_pitch_ease`, 644 `aim_handback`).
+- **Head tilt** (637 `eye_roll`, 638 `hands_level`): tilting your head no longer tilts the gun the other way, and the 3D picture stays right.
+- **Lean** (639, `lean_hips`): the lean splits between the upper body and the hips; past both limits the body stops.
+
+**Known issue:** the pistol in the driver's seat can sit off your hand if you have not held the pistol on foot earlier in that session (the seated hold is learned from your on-foot pistol). Draw the pistol on foot once before you drive.
+
 ## Beta 0.5.1 (tag v0.50.1-beta, 2026-12-13): a hotfix
 
 The same build 632 as Beta 0.5.0, with `fg_loop = 0` and `lens_mask = 0` in the shipped `grwxr.cfg`: on one tester's PC they gave a multicolored, static, frozen picture in the headset. Already on 0.5.0: set both to 0 in `GRWVR\grwxr.cfg` and restart the game, or reinstall.

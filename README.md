@@ -7,7 +7,7 @@ DirectX 11). True stereo rendered by the game's own engine, two cameras a frame,
 injected through a `dxgi.dll` proxy. **No game files are modified, ever.**
 
 > [!WARNING]
-> ## BETA 0.5.1: PLAYABLE, BUT IN BETA. EXPECT MINOR BUGS AND ISSUES.
+> ## BETA 0.6.0: PLAYABLE, BUT IN BETA. EXPECT MINOR BUGS AND ISSUES.
 >
 > This is the first beta. The mod is in a **playable state**: you can play the campaign in VR from start to
 > finish with your hands on the gun. It is still a **beta**, so expect minor bugs, rough edges and the
@@ -24,13 +24,14 @@ injected through a `dxgi.dll` proxy. **No game files are modified, ever.**
 > Connect: Settings, General, untick the in-game overlay. Steam: Settings, In Game, untick the overlay, and
 > untick it in the game's Properties as well.
 >
-> **Download: [Beta 0.5.1](https://github.com/Firejumper93/GhostReconWildlandsVR/releases/tag/v0.50.1-beta)**
-> ([GRW-XR-0.5.1-beta.zip](https://github.com/Firejumper93/GhostReconWildlandsVR/releases/download/v0.50.1-beta/GRW-XR-0.5.1-beta.zip)):
+> **Download: [Beta 0.6.0](https://github.com/Firejumper93/GhostReconWildlandsVR/releases/tag/v0.60.0-beta)**
+> ([GRW-XR-0.6.0-beta.zip](https://github.com/Firejumper93/GhostReconWildlandsVR/releases/download/v0.60.0-beta/GRW-XR-0.6.0-beta.zip)):
 > unzip anywhere, run `install.bat`, read `INSTALL.txt`. The installer finds an earlier install and asks before
-> replacing it. (The release tag reads `v0.50.1-beta` only so it sorts after the older v0.30.0; the version is
-> Beta 0.5.1.) Beta 0.5.1 is a hotfix: the same mod as 0.5.0 with `fg_loop` and `lens_mask` off in `grwxr.cfg`
-> (on one tester's PC they gave a multicolored, static, frozen picture). Already on 0.5.0? Set both to 0 in
-> `GRWVR\grwxr.cfg` and restart the game, or reinstall.
+> replacing it. (The release tag reads `v0.60.0-beta` only so it sorts after the older v0.30.0; the version is
+> Beta 0.6.0.) New in 0.6.0: point at menus with your controller (a dot and a beam, a trigger squeeze clicks), the
+> menu pages and the Ghost Room stay on the flat menu screen, rounds leave from the barrel you see, recoil climbs the
+> gun and your arms instead of your view, and tilting your head no longer tilts the gun. See the
+> [changelog](CHANGELOG.md).
 >
 > **Before you play:** turn **Asynchronous Spacewarp off** (Oculus Debug Tool), **never use a temporal
 > anti-aliasing mode** (SMAA or Off), and turn Windows **Hardware-accelerated GPU scheduling off** (Settings,

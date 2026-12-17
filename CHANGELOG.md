@@ -5,6 +5,22 @@ so on) are the development ledger's numbering and appear here so bug reports can
 name an exact build. Entries are verified in the headset on the test system unless
 marked otherwise.
 
+## Beta 0.7.0 (tag v0.70.0-beta, 2026-12-17): the HUD, night vision and thermal in both eyes, menus done
+
+**Builds 649 to 712.** Everything below was played in the headset on the test machine, and is on in the shipped `grwxr.cfg`.
+
+- **Night vision and thermal in both eyes** (710, `cam2_goggle_sync`): the goggle effect runs in both eye cameras.
+- **The HUD in both eyes** (707, `hud_eye`; 711, `hud_eye_pull`): the game's HUD drawn in both eyes through its own UI pass, about 2 m ahead and a little below eye level, the whole layout inside both lenses; the minimap and its icons pulled in from the bottom right corner to the clear part of the lens at full size; the world markers and the vehicle HUD shifted per eye onto their targets. The compass and the objective text are still left-eye only.
+- **Menus done** (692 to 702, `menu_room`, `menu_cursor_fit`, `menu_quiet`, `menu_stick`, `menu_map_pad`, `menu_bumpers`): every menu on one flat screen fixed in the room where it opened, 2 m ahead; the grips are the tabs, the right stick scrolls lists, the trigger or A clicks, B goes back; the map on the game's own pad controls (left stick cursor, A select, hold A fast travel, RT / LT zoom); the left trigger reaches the game in menus and on the map again (701).
+- **Charging handles and slides on the left trigger** (686 `charge_trigger`, 687 `charge_wide`): take, hold, let go, never the grip, from 8 cm on every gun; while a gun waits to be charged an open left hand near the handle takes the handle, not the front grip (680 `charge_claim`).
+- **Holsters**: gun to gun at the slots (674 `holster_swap`); a draw from empty hands plays the game's own draw of exactly that gun (679 `draw_exact`); the slots on a fixed body under the head that drop with the crouch (663 `slot_fixed`), the pouch taps the hand (664), a few centimetres of leave margin (665).
+- **The manual reload's fill acknowledged** every time (662 `reload_fill_ack`).
+- **Arm calibration** once per launch at the main menu, a T-pose then each controller on its own shoulder, saved to `GRWVR\grwxr-cal.txt` (671, 675 `ik_cal`); Nomad's arms drawn at your length (673 `ik_arm`); with empty hands the arms follow the controllers directly (668 `unarmed_raw`) and the right forearm takes the hand's roll (672 `twist_r_empty`); the chest turns toward both hands (670 `torso_hands`).
+- **Vehicles**: the right stick click no longer changes seats under the driver's pistol draw (683 `seat_r3_off`); a rare bad pointer at a vehicle exit is caught (684).
+- **The monitor mirror** shows the left eye, centred (659 `desk_mono_eye`).
+
+**Known:** in a vehicle the world markers sit off where you look (the game places them from the car's camera). A fix is in the build behind `marker_cam = 2` but has not been tested yet; it ships off (`marker_cam = 0`).
+
 ## Beta 0.6.0 (tag v0.60.0-beta, 2026-12-14): point at menus, recoil on the gun
 
 **Builds 637 to 648.** Everything below was played in the headset on the test machine, and is on in the shipped `grwxr.cfg`.
